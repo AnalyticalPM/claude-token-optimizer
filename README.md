@@ -45,7 +45,7 @@ For maximum token efficiency in automated pipelines.
 ---
 The screenshot after i run some tests :
 
-https://github.com/KINGSTAR-OMEGA/claude-token-optimizer/blob/76a0425bdffd69f9b228bd0612d3082f5741082b/Screenshot%202026-04-12%20201250.png
+![image alt ](https://github.com/KINGSTAR-OMEGA/claude-token-optimizer/blob/76a0425bdffd69f9b228bd0612d3082f5741082b/Screenshot%202026-04-12%20201250.png)
 
 ## 📥 Installation
 
